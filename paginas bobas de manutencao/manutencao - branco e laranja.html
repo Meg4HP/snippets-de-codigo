@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Em Manutenção</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --azul: #FF5A00;
+      --amarelo: #FF7A1A;
+      --amarelo-marca: #FFA94D;
+      --branco: #FFFFFF;
+      --texto-escuro: #000000;
+      --texto-secundario: #555555;
+      --cinza-borda: #EEEEEE;
+    }
+
+    body {
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--branco);
+      font-family: 'Montserrat', sans-serif;
+      padding: 1.5rem;
+      text-align: center;
+      color: var(--texto-secundario);
+    }
+
+    .container {
+      max-width: 420px;
+      width: 100%;
+    }
+
+    .icone {
+      margin-bottom: 1.5rem;
+    }
+
+    .icone svg {
+      width: 64px;
+      height: 64px;
+    }
+
+    .titulo {
+      color: var(--texto-escuro);
+      font-size: clamp(1.8rem, 5vw, 2.6rem);
+      font-weight: 700;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .titulo .barra-progresso {
+      margin: 1rem auto 0;
+    }
+
+    .subtitulo {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .info-box {
+      background-color: #FAFAFA;
+      border: 1px solid var(--cinza-borda);
+      border-radius: 12px;
+      padding: 1.4rem;
+      margin: 1.8rem 0;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .barra-progresso {
+      width: 100%;
+      max-width: 180px;
+      height: 4px;
+      background-color: #F1F1F1;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .barra-progresso-inner {
+      width: 60%;
+      height: 100%;
+      background-color: var(--azul);
+      border-radius: 999px;
+      animation: progresso 2s ease-in-out infinite;
+    }
+
+    /* ANIMAÇÃO ORIGINAL RESTAURADA */
+    @keyframes progresso {
+      0%, 100% {
+        transform: translateX(-100%);
+      }
+      50% {
+        transform: translateX(100%);
+      }
+    }
+
+    .footer {
+      margin-top: 2rem;
+      font-size: 0.75rem;
+      color: #999;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <div class="icone">
+      <svg viewBox="0 0 24 24" fill="none">
+        <circle cx="12" cy="12" r="10" stroke="#FF5A00" stroke-width="2"/>
+        <path d="M12 7V13" stroke="#FF5A00" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="12" cy="17" r="1.5" fill="#FF5A00"/>
+      </svg>
+    </div>
+
+    <h1 class="titulo">
+      Em manutenção
+      <div class="barra-progresso">
+        <div class="barra-progresso-inner"></div>
+      </div>
+    </h1>
+
+    <p class="subtitulo">
+      Estamos melhorando sua experiência
+    </p>
+
+    <div class="info-box">
+      Esta página está passando por uma manutenção programada.
+      Voltaremos em breve com novidades.
+    </div>
+
+  </div>
+</body>
+</html>

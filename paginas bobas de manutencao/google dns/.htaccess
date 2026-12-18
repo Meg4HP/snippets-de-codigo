@@ -1,0 +1,2 @@
+ErrorDocument 404 /default.php
+ErrorDocument 403 /default.php

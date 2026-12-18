@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Em Manutenção</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --azul: #2D3277;
+      --amarelo: #FFE600;
+      --amarelo-marca: #F7D032;
+      --branco: #FFF;
+      --texto-escuro: #000;
+      --texto-secundario: #444;
+    }
+
+    html {
+      font-size: 100%;
+    }
+
+    body {
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--amarelo);
+      font-family: 'Proxima Nova', 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      padding: 1.5rem;
+      text-align: center;
+      color: var(--texto-secundario);
+    }
+
+    .container {
+      max-width: 40rem;
+      width: 100%;
+    }
+
+    .icone {
+      margin-bottom: 2rem;
+    }
+
+    .icone svg {
+      width: 5rem;
+      height: 5rem;
+    }
+
+    .titulo {
+      background-color: var(--amarelo);
+      color: var(--texto-escuro);
+      font-size: clamp(1.75rem, 5vw, 3rem);
+      font-weight: 700;
+      padding: 0.75rem 1.5rem;
+      display: inline-block;
+      margin-bottom: 1.5rem;
+      line-height: 1.2;
+    }
+
+    .subtitulo {
+      color: var(--texto-secundario);
+      font-size: clamp(1rem, 3vw, 1.25rem);
+      font-weight: 600;
+      margin-bottom: 1rem;
+      line-height: 1.4;
+    }
+
+    .descricao {
+      color: var(--texto-secundario);
+      font-size: clamp(0.875rem, 2.5vw, 1rem);
+      line-height: 1.6;
+      margin-bottom: 2.5rem;
+    }
+
+    .info-box {
+      background-color: var(--branco);
+      border-radius: 0.5rem;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .info-box p {
+      color: var(--texto-secundario);
+      font-size: 0.875rem;
+      line-height: 1.6;
+    }
+
+    .info-box strong {
+      color: var(--azul);
+    }
+
+    .contato {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .contato a {
+      color: var(--azul);
+      text-decoration: none;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      transition: opacity 0.2s ease;
+    }
+
+    .contato a:hover {
+      opacity: 0.7;
+      text-decoration: underline;
+    }
+
+    .barra-progresso {
+      width: 100%;
+      max-width: 15rem;
+      height: 0.25rem;
+      background-color: rgba(45, 50, 119, 0.2);
+      border-radius: 0.125rem;
+      margin: 2rem auto 0;
+      overflow: hidden;
+    }
+
+    .barra-progresso-inner {
+      width: 60%;
+      height: 100%;
+      background-color: var(--azul);
+      border-radius: 0.125rem;
+      animation: progresso 2s ease-in-out infinite;
+    }
+
+    @keyframes progresso {
+      0%, 100% {
+        transform: translateX(-100%);
+      }
+      50% {
+        transform: translateX(100%);
+      }
+    }
+
+    .footer {
+      margin-top: 3rem;
+    }
+
+    .footer p {
+      color: var(--texto-secundario);
+      font-size: 0.75rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="icone">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="38" stroke="#2D3277" stroke-width="4"></circle>
+        <path d="M40 20V45" stroke="#2D3277" stroke-width="4" stroke-linecap="round"></path>
+        <circle cx="40" cy="56" r="3" fill="#2D3277"></circle>
+      </svg>
+    </div>
+
+    <h1 class="titulo">Em Manutenção<div class="barra-progresso">
+      <div class="barra-progresso-inner"></div>
+    </div></h1>
+    
+    <p class="subtitulo">Estamos trabalhando para melhorar sua experiência</p>
+
+    <!-- <p class="descricao">
+      Nosso site está passando por uma atualização programada. 
+      Voltaremos em breve com novidades!
+    </p> -->
+
+    <div class="info-box">
+      Nosso site está passando por uma atualização programada. 
+      Voltaremos em breve com novidades!
+      </p>
+      <!-- <p>
+        <strong>Previsão de retorno:</strong> em algumas horas.<br>
+        Agradecemos sua compreensão e paciência.
+      </p> -->
+    </div>
+</div>
+
+</body></html>

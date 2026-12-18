@@ -1,0 +1,1 @@
+gerar dados em php ou js para sabe-se lá que motivo - muitas vezes precisamos de "pessoas mockup", dados fictícios pra testes, mas gerar "Fulano Teste" é foda cara. isso aqui resolve o problema, gera dados mockup realistas

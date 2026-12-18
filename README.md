@@ -1,0 +1,4 @@
+este repo contém pastas (repos?) com snippets de código em maioria antigos, mas ainda úteis. futuramente pretendo publicar projetos de fato, mas até o momento não tive tempo de me organizar pra torná-los open-source e tudo mais. boa parte do meu código "fechado" já passou na mão do digital todin kkkkkkk se você trabalha ou já trabalhou com marketing entre 2020 e 2026, você provavelmente já usou algum código ou serviço feito por mim, sabendo disso ou não.
+
+todo o material original está sempre sob a licença [WTFPL v2](LICENSE) Do What the Fuck You Want to Public License.
+materiais de terceiros seguem [os termos de seus respectivos titulares](LICENSE-SCOPE.md) e tudo mais essas chatice toda
